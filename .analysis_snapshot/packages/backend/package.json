@@ -1,0 +1,35 @@
+{
+  "name": "@tanstack/backend",
+  "version": "1.0.0",
+  "type": "module",
+  "exports": {
+    "./convex/_generated/*": "./convex/_generated/*",
+    "./convex/*": "./convex/*"
+  },
+  "scripts": {
+    "build": "echo 'Convex backend - no build needed'",
+    "check-types": "tsc --noEmit",
+    "dev": "convex dev",
+    "dev:setup": "convex dev --configure --until-success",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "@vitest/coverage-v8": "^3.0.0",
+    "typescript": "catalog:",
+    "vitest": "^3.0.0"
+  },
+  "dependencies": {
+    "@convex-dev/better-auth": "catalog:",
+    "@useautumn/convex": "^0.0.15",
+    "better-auth": "catalog:",
+    "convex": "catalog:",
+    "firecrawl": "^4.5.0",
+    "zod": "^4.1.12"
+  }
+}
