@@ -1,0 +1,176 @@
+# =====================================================
+# Dependencies
+# =====================================================
+node_modules/
+.pnp
+.pnp.js
+.pnpm-store/
+
+# =====================================================
+# Build Outputs
+# =====================================================
+dist/
+build/
+out/
+*.tsbuildinfo
+.tsbuildinfo
+
+# TanStack Start SSR build artifacts
+apps/web/.vinxi/
+apps/web/.output/
+
+# Cloudflare Workers
+.wrangler/
+wrangler.toml.bak
+.dev.vars.bak
+
+# Convex
+packages/backend/.convex/
+
+# =====================================================
+# Environment Variables
+# =====================================================
+.env
+.env.local
+.env.*.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# =====================================================
+# Logs
+# =====================================================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+dev-debug.log
+
+# =====================================================
+# Testing
+# =====================================================
+coverage/
+.nyc_output/
+.vitest/
+
+# Playwright
+test-results/
+playwright-report/
+playwright/.cache/
+
+# =====================================================
+# IDEs and Editors
+# =====================================================
+# VSCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# JetBrains IDEs
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Visual Studio
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# =====================================================
+# OS Specific
+# =====================================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+
+# Linux
+.directory
+.Trash-*
+
+# =====================================================
+# Monorepo & Build Tools
+# =====================================================
+# Turbo
+.turbo/
+
+# Better-T-Stack
+.alchemy/
+
+# =====================================================
+# Cache & Temporary Files
+# =====================================================
+.cache/
+.temp/
+.tmp/
+tmp/
+temp/
+*.tmp
+*.bak
+*.swp
+
+# Package managers
+.yarn/cache/
+.yarn/unplugged/
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnp.*
+
+# =====================================================
+# Miscellaneous
+# =====================================================
+*.tgz
+*.pid
+*.seed
+*.pid.lock
+
+# =====================================================
+# Documentation & Secrets
+# =====================================================
+# CircleCI environment variables guide (contains secrets)
+.circleci/ADD_ENV_VARS.md
+.circleci/ENVIRONMENT_VARIABLES.md
+
+# Session documentation (generated files)
+*_SUMMARY.md
+*_GUIDE.md
+*_IMPLEMENTATION.md
+*_FIX.md
+*_IMPROVEMENTS.md
+
+# =====================================================
+# Task Master AI (optional - uncomment if needed)
+# =====================================================
+# Uncomment these lines if you don't want to track tasks in git
+# .taskmaster/tasks/tasks.json
+# .taskmaster/tasks/*.md
